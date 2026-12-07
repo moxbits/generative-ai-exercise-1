@@ -1,0 +1,21 @@
+{
+  "pair_id": "elahi-pair1",
+  "domain": "computer science",
+  "paper_a": {
+    "title": "Neural Collaborative Filtering",
+    "authors": "Xiangnan He, Lizi Liao, Hanwang Zhang, Liqiang Nie, Xia Hu, Tat-Seng Chua",
+    "year": 2017,
+    "doi_or_url": "https://arxiv.org/pdf/1708.05031"
+  },
+  "paper_b": {
+    "title": "Neural Collaborative Filtering vs. Matrix Factorization Revisited",
+    "authors": "Steffen Rendle, Walid Krichene, Li Zhang, John Anderson",
+    "year": 2020,
+    "doi_or_url": "https://arxiv.org/pdf/2005.09683"
+  },
+  "conflicting_claim": "Replacing the dot product in matrix factorization with a learned MLP-based similarity (MLP, NeuMF) improves top-N recommendation quality on MovieLens-1M and Pinterest.",
+  "conflict_type": "replication_failure",
+  "evidence_a": "Section 4.2, Figure 4 and Figure 5: NeuMF beats the MF baselines eALS and BPR on both datasets, with average relative improvements of 4.5% and 4.9%, and the gains are reported as statistically significant (p < 0.01). Table 2: pretrained NeuMF reaches HR@10 0.730 / NDCG@10 0.447 on MovieLens and about 0.88 / 0.555 on Pinterest. Section 4.4, Tables 3-4: stacking more MLP layers improves results, which the authors cite as evidence that deep non-linear interaction functions help. Section 1 and Section 2.2: the inner product is described as a limiting, fixed interaction function.",
+  "evidence_b": "Section 3.3, Figure 2: with the same datasets, splits and evaluation protocol, a properly tuned dot-product MF with biases beats MLP and NeuMF on all metrics and nearly all embedding dimensions (the one exception is HR@10 on MovieLens at d=192, where pretrained NeuMF is competitive). Section 3.4, Table 1: against non-cherry-picked numbers from Dacrema et al., MF scores HR@10 0.7294 / NDCG@10 0.4523 on MovieLens and 0.8895 / 0.5794 on Pinterest, versus 0.7093 / 0.4349 and 0.8777 / 0.5576 for MLP+GMF. Section 3.3.3: the GMF results in A are likely under-regularized (the scaling argument in Eq. 7). Section 3.4: A's MLP/NeuMF numbers use the best iteration chosen on the test set, so they are optimistic. Section 4, Figure 3: an MLP needs a lot of data and capacity to approximate a dot product. Section 5: MLP similarity costs O(d^2) per item and does not support fast maximum inner product search.",
+  "explanation": "Paper B reruns Paper A's own experiment (same data, splits and metrics) and finds the claimed advantage of learned MLP similarity disappears against a carefully tuned dot-product MF. B attributes this to weak baselines in A (BPR/eALS and GMF were poorly tuned or regularized), test-set selection of the stopping iteration in A, and the difficulty of learning a dot product with an MLP. Scope notes: this is a replication-style conflict on the same benchmarks, not a conflict between different settings. B does not dispute that MLPs are universal approximators, nor that ensembling (pretrained NeuMF) can help. B concedes that results on other datasets may differ (Section 3.5) and that A's MLP and NeuMF may not have been set up optimally. A reports 'predictive factors' while B converts to embedding dimension (Appendix A.3), so curves must be compared on the same axis. B also adds claims A does not make (serving cost, learnability), which extend the disagreement beyond accuracy."
+}

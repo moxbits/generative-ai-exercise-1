@@ -1,0 +1,53 @@
+[
+    {
+        "pair_id": 1,
+        "paper_a": "Neural Collaborative Filtering (He et al., 2017)",
+        "paper_b": "Neural Collaborative Filtering vs. Matrix Factorization Revisited (Rendle et al., 2020)",
+        "results": {
+            "zero_shot": {
+                "conflict_type": "Replication failure",
+                "conflicting_claim": "Whether replacing the dot product with a multi-layer perceptron (MLP) in collaborative filtering models leads to significant performance improvements over matrix factorization.",
+                "explanation": "Paper A claims that using a multi-layer perceptron to learn user-item interactions (NCF) yields significant improvements over state-of-the-art methods, which rely on matrix factorization and inner products. Paper B revisits these experiments and reports that, with proper hyperparameter selection, a simple dot product substantially outperforms the proposed learned similarities, effectively failing to reproduce the claimed superiority of the MLP-based approach."
+            },
+            "structured_comparison": {
+                "conflict_type": "Contradictory results",
+                "conflicting_claim": "Whether replacing the dot product in matrix factorization with a neural network (MLP) improves recommendation performance.",
+                "explanation": "Paper A claims that using a multi-layer perceptron to model user-item interactions yields significant improvements over state-of-the-art methods, which rely on matrix factorization and inner products. In contrast, Paper B revisits these experiments and reports that a simple dot product substantially outperforms the learned similarities when hyperparameters are properly selected. Thus, the studies report opposing findings regarding the efficacy of neural collaborative filtering compared to传统 "
+            }
+        }
+    },
+    {
+        "pair_id": 2,
+        "paper_a": "Power posing: Brief nonverbal displays affect neuroendocrine levels and risk tolerance (Carney et al., 2010)",
+        "paper_b": "Assessing the robustness of power posing: No effect on hormones and risk tolerance in a large sample of men and women (Ranehill et al., 2015)",
+        "results": {
+            "zero_shot": {
+                "conflict_type": "Replication failure",
+                "conflicting_claim": "Whether brief power posing causes significant changes in neuroendocrine levels (testosterone and cortisol) and risk tolerance.",
+                "explanation": "Paper A claims that high-power posing leads to elevations in testosterone, decreases in cortisol, and increased risk tolerance. Paper B, a conceptual replication with a larger sample and blinded experimenters, found no significant effects of power posing on hormonal levels or behavioral risk-taking tasks, thereby failing to reproduce the core physiological and behavioral findings of Paper A."
+            },
+            "structured_comparison": {
+                "conflict_type": "Replication failure",
+                "conflicting_claim": "Paper A claims that power posing causes significant changes in neuroendocrine levels (testosterone and cortisol) and increased risk tolerance, whereas Paper B reports no significant effect of power posing on hormonal levels or behavioral risk-taking tasks.",
+                "explanation": "Paper B explicitly describes itself as a conceptual replication of Paper A, utilizing a substantially larger sample size and a blinded experimental design to test the original findings. While Paper A reported significant effects on hormones and risk tolerance, Paper B failed to reproduce these physiological and behavioral results, finding only an effect on self-reported feelings of power. This constitutes a replication failure where a later study cannot reproduce the specific results (hormon"
+            }
+        }
+    },
+    {
+        "pair_id": 3,
+        "paper_a": "Effects of prosocial video games on prosocial behavior (Greitemeyer & Osswald, 2010)",
+        "paper_b": "Failure to demonstrate that playing violent video games diminishes prosocial behavior (Tear & Nielsen, 2013)",
+        "results": {
+            "zero_shot": {
+                "conflict_type": "Replication failure",
+                "conflicting_claim": "Whether playing video games (specifically prosocial or violent) significantly influences prosocial behavior.",
+                "explanation": "Paper A reports that playing prosocial video games significantly increases helping behavior and prosocial thoughts compared to neutral games. Paper B attempts to replicate these findings using both contemporary and classic games but fails to find any significant effect of game type on prosocial behavior, explicitly stating they could not substantiate the conjecture that video game play affects such behavior."
+            },
+            "structured_comparison": {
+                "conflict_type": "Replication failure",
+                "conflicting_claim": "Whether playing video games (specifically prosocial or violent) significantly influences prosocial behavior.",
+                "explanation": "Paper A reports that playing prosocial video games significantly increases helping behavior compared to neutral games. Paper B explicitly attempts to replicate and extend these findings using both contemporary and classic games but fails to find any significant effect of the type of game played on prosocial behavior, concluding that the initial conjecture is not substantiated."
+            }
+        }
+    }
+]

@@ -1,0 +1,21 @@
+{
+  "pair_id": "elahi-pair3",
+  "domain": "psychology",
+  "paper_a": {
+    "title": "Effects of Prosocial Video Games on Prosocial Behavior",
+    "authors": "Tobias Greitemeyer, Silvia Osswald",
+    "year": 2010,
+    "doi_or_url": "https://scispace.com/pdf/effects-of-prosocial-video-games-on-prosocial-behavior-40rr3oezpr.pdf"
+  },
+  "paper_b": {
+    "title": "Failure to Demonstrate That Playing Violent Video Games Diminishes Prosocial Behavior",
+    "authors": "Morgan J. Tear, Mark Nielsen",
+    "year": 2013,
+    "doi_or_url": "https://journals.plos.org/plosone/article/file?id=10.1371/journal.pone.0068382&type=printable"
+  },
+  "conflicting_claim": "Playing a prosocial video game (e.g., Lemmings) makes people more likely to spontaneously help (pen/pencil-drop task) than playing a neutral or violent game.",
+  "conflict_type": "replication_failure",
+  "evidence_a": "Experiment 1 (N = 54, Lemmings vs. Tetris vs. Lamers, 8 min of play): 12/18 (67%) of prosocial-game players picked up the spilled pencils, versus 6/18 (33%) for neutral and 5/18 (28%) for aggressive, chi2(2, N = 54) = 6.51, p < .05. Experiment 4 (N = 37, blind experimenter): 63% vs. 22%, chi2(2, N = 37) = 6.31, p < .05, and the effect was mediated by prosocial thoughts. Experiments 2 and 3 found the same direction on other helping measures (further studies: 100% vs. 68%; helping a harassed woman: 56% vs. 22%). The violent game did not reduce helping relative to the neutral game (28% vs. 33%) in Experiment 1.",
+  "evidence_b": "Experiment 3, a procedural replication (N = 32, 16 per cell; Lemmings vs. Lamers, 8 min, pens dropped mid-session): no difference, chi2(1, N = 32) = 0.53, p = .716, and the violent-game group helped more (68.8%) than the prosocial-game group (56.3%) (Table 3). Experiment 1 (N = 64, 20 min, contemporary games): the prosocial game World of Zoo had a helping rate of 18.8%, versus 31.3% for the non-violent game Portal 2 and 37.5% for Call of Duty (Table 1); the violence-present vs. violence-absent comparison gave chi2 = 0.00, p = 1.000. Experiment 2 (N = 64): game type had no effect (Session-Ends 38% vs. 25%, p = .444; Session-Continues 87% vs. 63%, p = .096), but the timing of the pen-drop changed helping from 31% to 75% (p < .001). General Discussion: effect sizes were very small (0 to .188).",
+  "explanation": "Paper B could not reproduce the helping advantage of prosocial games that Paper A reports with the pen-drop paradigm, either with contemporary games (Exp. 1) or with a procedural replication using the same classic games and 8-minute exposure (Exp. 3). Paper B's results indicate that the context of the task affected helping more than the game played. Scope notes: (1) The two papers agree that violent games did not lower helping relative to neutral games; B's title targets violent games, while A's main claim is about prosocial games, so the real conflict is over the prosocial effect. (2) B's Exp. 3 had no neutral Tetris condition (it compared Lemmings with Lamers) and Exp. 1 used World of Zoo, which B itself says may not be seen as prosocial and which differed from the other games in arousal, so these tests are not direct copies of A's prosocial-vs-neutral comparison. (3) B did not test A's other measures (Exp. 2 and 3 of A: willingness to help further studies, intervening in a harassment situation), and B concedes that a failure on one measure does not discredit them. (4) Both papers used small cells (about 16-18 per condition), the experimenter was not blind in A's Exp. 1 or in any of B's studies, and the samples differed (German vs. Australian undergraduates). Together these differences leave the conflict as a failed replication of one specific finding, not a refutation of all of A's results."
+}
